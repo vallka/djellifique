@@ -5,8 +5,8 @@
   const STATUS_UPDATE_URL = "/api/v1/prestashop/order/updatestatus/";
   const STATUS_ID_READY = 39;
 
-  // ⚠️ Don't keep real tokens in frontend JS.
-  const API_TOKEN = "Token 6b246cc18769c6ec02dc20009649d5ae5903d454";
+  // Limited token (order status changes only), put into the page by OrderDetailListView
+  const API_TOKEN = "Token " + window.GQ_STATUS_TOKEN;
 
   // ---- State ----
   let idOrder = null;

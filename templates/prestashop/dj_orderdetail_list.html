@@ -209,6 +209,7 @@
 {% endblock %}
 
 {% block extra_js %}
+  <script>window.GQ_STATUS_TOKEN = "{{ status_token }}";</script>
   <script defer src="{% static_url 'js/dj_orderdetail_list.js' %}"></script>
 
   <script src="https://unpkg.com/@zxing/library@latest"></script>

@@ -11,6 +11,7 @@ from django.views.decorators.http import require_POST
 
 from django.views import generic
 from rest_framework import serializers
+from rest_framework.authtoken.models import Token
 from django.db import connections
 from icecream import ic
 
@@ -133,6 +134,8 @@ class OrderDetailListView(generic.ListView):
 
         context['order'] = qs[0]
         context['total_qnt'] = total_qnt
+        status_token = Token.objects.filter(user__username='api-picking-status').first()
+        context['status_token'] = status_token.key if status_token else ''
 
         return context
 

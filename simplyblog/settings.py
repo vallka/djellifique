@@ -253,7 +253,7 @@ EMAIL_BCC_TO = None
 
 REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': [
-        'rest_framework.authentication.TokenAuthentication',  
+        'simplyblog.scoped_auth.ScopedTokenAuthentication',  
         'rest_framework.authentication.SessionAuthentication',
         'rest_framework.authentication.BasicAuthentication',
     ],
